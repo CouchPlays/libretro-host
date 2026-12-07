@@ -1,0 +1,10 @@
+{
+  "name": "couchplays-libretro-spike",
+  "private": true,
+  "type": "module",
+  "description": "libretro host + per-core gate. Local tooling only.",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "playwright-core": "1.65.1"
+  }
+}
